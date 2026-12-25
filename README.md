@@ -24,7 +24,7 @@ Ensure that the following libraries are installed in the correct Python environm
 * typing
 
 ### How to use
-`holiday_override` expects a dictionary with dataframes, where each dataframe is already reindexed (i.e. no missing timestamps) and contains the columns `status` and `trade_date`. These come from another repository: https://github.com/lewinhafner/Historical-CME-Equity-Futures-Session-Reconstructor.
+`holiday_override` expects a dictionary with dataframes, where each dataframe is already reindexed (i.e. no missing timestamps) and contains the columns `status` and `trade_date`. These come from [another repository](https://github.com/lewinhafner/Historical-CME-Equity-Futures-Session-Reconstructor).
 
 `holiday_override` further expects `holidays`, a list of CME_holiday instances. Each instance is associated with an `effective_start` and `effective_end`, i.e. an interval in America/Chicago time within which changes defined by `action` apply. Multiple holiday instances can reference the same interval, e.g. needed when CME (1) closes early and (2) shifts the trade-date. 
 
