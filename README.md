@@ -49,5 +49,5 @@ CME_holiday(
 )
 ```
 
-# Future directions
+### Future directions
 Future versions will likely make minor adjustments to ensure the accuracy of holiday objects.
